@@ -1,0 +1,26 @@
+# # Core
+# streamlit>=1.35.0
+# pdfplumber>=0.11.0
+# pandas>=2.0.0
+# numpy>=1.26.0
+ 
+# # AI providers
+# google-generativeai>=0.5.0      # Gemini (primary)
+# anthropic>=0.25.0                # Claude (fallback) — optional but recommended
+ 
+# # Enhanced table extraction (optional but strongly recommended)
+# camelot-py[cv]>=0.11.0           # bordered + borderless tables
+# opencv-python-headless>=4.9.0   # required by camelot
+ 
+# # OCR fallback for scanned PDFs (optional)
+# pytesseract>=0.3.10
+# Pillow>=10.0.0
+# # Also install system package: sudo apt-get install tesseract-ocr
+
+streamlit>=1.35.0
+transformers>=4.40.0
+torch>=2.2.0
+datasets>=2.19.0
+pandas>=2.2.0
+numpy>=1.26.0
+sentencepiece>=0.1.99
